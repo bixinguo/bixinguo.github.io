@@ -89,6 +89,16 @@ a:visited {
   font-family: "Rubik", sans-serif;
 }
 
+.toggle-text {
+  display: inline;
+  background: none;
+  border: none;
+  padding: 0;
+  font: inherit;
+  color: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+}
 </style>
 </head>
 <body>
@@ -116,7 +126,7 @@ a:visited {
 		
   <p><b>Reduction and emergence.</b> Reduction is sometimes taken to be a relation between objects, and sometimes a relation between scientific theories. I investigate how these two kinds of reduction can be related—whether one is prior to the other. I argue that there are two distinct approaches to understanding reduction—what I call the <i>ontology-first approach</i> and the <i>theory-first approach</i><span id="more-1" hidden>—which correspond to two ways in which ontological reduction and inter-theoretic reduction can be related. Further, I argue for the significance of this distinction by demonstrating that either one or the other approach has been taken as an implicit assumption in, and has in fact shaped, our understanding of what statistical mechanics is (whether its correct framework is Boltzmannian or Gibbsian). More specifically, I argue that Boltzmannian statistical mechanics assumes and relies on the ontology-first approach, whereas Gibbsian statistical mechanics should assume the theory-first approach.</span>
 	      <button type="button" class="toggle-text" aria-controls="more-1"
-          aria-expanded="false" aria-label="Show more">Show more</button>
+        aria-expanded="false" aria-label="Show more">Show more</button>
 	  </p>
 	  <ul style="list-style-type: disc; padding-left: 2em; margin: 0;">
 	  <li><span style="color: #1B5886;"><b class="topic-heading">“<a href="https://doi.org/10.1017/psa.2023.52" class="same-color">Two Approaches to Reduction: A Case Study from Statistical Mechanics</a>”, <i>Philosophy of Science,</i>91(4), 2024, pp. 969-989. <a href="https://philsci-archive.pitt.edu/22733/">(Preprint)</a></b></span></li>
@@ -247,7 +257,7 @@ a:visited {
       moreText.hidden = !expanded;
       button.setAttribute('aria-expanded', String(expanded));
       button.setAttribute('aria-label', expanded ? 'Show less' : 'Show more');
-      button.textContent = expanded ? 'Show less' : '…';
+      button.textContent = expanded ? 'Show less' : 'Show more';
     });
   });
 </script>

@@ -200,5 +200,19 @@ a:visited {
             <!-- Add more navigation links as needed -->
         </ul>
     </div>
+	
+<script>
+  const button = document.getElementById('toggle-text');
+  const moreText = document.getElementById('more-text');
+
+  button.addEventListener('click', () => {
+    const expanded = moreText.hidden;
+    moreText.hidden = !expanded;
+    button.setAttribute('aria-expanded', String(expanded));
+    button.setAttribute('aria-label', expanded ? 'Show less' : 'Show more');
+    button.textContent = expanded ? 'Show less' : '…';
+  });
+</script>
+	
 </body>
 </html>
